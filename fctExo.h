@@ -16,4 +16,7 @@ void AfficherMessageAcceuil();
 // Fonction 2 : Divise deux nombres réels
 double Diviser(double dividende, double diviseur);
 
+// Fonction 3 : Calcule le nombre de coups max (méthode dichotomique)
+int CalculerNbCoupsDichoto(int borneMax);
+
 #endif // FCTEXO_H

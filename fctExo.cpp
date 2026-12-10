@@ -1,7 +1,7 @@
 // fctExo.cpp
 // Benelkadi Abdoullah
 // 10/12/2026
-// Description : Implémentation des fonctions d'accueil et de division.
+// Description : Implémentation des fonctions d'accueil, de division et de dichotomie.
 //***********************************************************************************************************************************************
 //********************************************* Entete ******************************************************************************************
 
@@ -28,4 +28,15 @@ double Diviser(double dividende, double diviseur) {
         return 0.0;
     }
     return dividende / diviseur;
+}
+
+// Commit #3 : Nombre de coups max par dichotomie
+int CalculerNbCoupsDichoto(int borneMax) {
+    int coups = 0;
+    int intervalle = borneMax;
+    while (intervalle > 0) {
+        intervalle /= 2;
+        coups++;
+    }
+    return coups;
 }
