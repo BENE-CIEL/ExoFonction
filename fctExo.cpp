@@ -1,12 +1,13 @@
 // fctExo.cpp
 // Benelkadi Abdoullah
 // 10/12/2026
-// Description : Implémentation des fonctions d'accueil, de division et de dichotomie.
+// Description : Implémentation des fonctions d'accueil, de division, de dichotomie et de calcul logarithmique.
 //***********************************************************************************************************************************************
 //********************************************* Entete ******************************************************************************************
 
 #include "fctExo.h"
 #include <iostream>
+#include <cmath>
 
 using namespace std;
 
@@ -39,4 +40,21 @@ int CalculerNbCoupsDichoto(int borneMax) {
         coups++;
     }
     return coups;
+}
+
+// Commit #4 (Supplément) : Version avec boucle d'itération
+int CalculerNbCoupsBoucle(int borneMax) {
+    int coups = 0;
+    long long puissanceDeDeux = 1;
+    while (puissanceDeDeux <= borneMax) {
+        puissanceDeDeux *= 2;
+        coups++;
+    }
+    return coups;
+}
+
+// Commit #4 (Supplément) : Version avec logarithme en base 2
+int CalculerNbCoupsLog(int borneMax) {
+    if (borneMax <= 0) return 0;
+    return static_cast<int>(floor(log2(borneMax))) + 1;
 }
