@@ -13,4 +13,7 @@
 // Fonction 1 : Affiche un message de bienvenue
 void AfficherMessageAcceuil();
 
+// Fonction 2 : Divise deux nombres réels
+double Diviser(double dividende, double diviseur);
+
 #endif // FCTEXO_H
