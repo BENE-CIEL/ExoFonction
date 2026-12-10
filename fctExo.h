@@ -13,15 +13,4 @@
 // Fonction 1 : Affiche un message de bienvenue
 void AfficherMessageAcceuil();
 
-// Fonction 2 : Divise deux nombres réels
-double Diviser(double dividende, double diviseur);
-
-// Fonction 3 : Calcule le nombre de coups max (méthode dichotomique)
-int CalculerNbCoupsDichoto(int borneMax);
-
-// Supplément : Comparaison de performance (boucle vs logarithme)
-int CalculerNbCoupsBoucle(int borneMax);
-int CalculerNbCoupsLog(int borneMax);
-
 #endif // FCTEXO_H
-#pragma once
